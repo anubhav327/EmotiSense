@@ -2,8 +2,8 @@
 
 A low-latency Natural Language Processing web application and REST API built with **FastAPI**, **TF-IDF vectorization**, and **Scikit-Learn** to classify free-form English text into six distinct emotional categories (`Sadness`, `Anger`, `Love`, `Surprise`, `Fear`, `Joy`) with calibrated confidence scores.
 
-**Live Application:** `https://<your-render-service>.onrender.com`  
-**Interactive API Docs (Swagger):** `https://<your-render-service>about:sanitized`
+**Live Application:** `https://emotisense-df2j.onrender.com`  
+**Interactive API Docs (Swagger):** `https://.onrender.com`
 
 ---
 
